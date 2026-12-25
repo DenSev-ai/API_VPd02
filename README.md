@@ -1,9 +1,5 @@
 # ДЗ VPd02 «Документация + форматы данных»
 
-Урок: <https://university.zerocoder.ru/pl/teach/control/lesson/view?id=349871444>
-
-Трек — средний уровень плюс обязательный минимум. Живой прогон выполнен 25.12.2026.
-
 ## Что сделано
 
 - Скрипт `currency.py` собран по заданию и содержит `get_currency_rates(base: str) -> dict`, `save_to_file(data, path="currency_rate.json")`, `read_from_file(path)` и точку входа `if __name__ == "__main__":`.
